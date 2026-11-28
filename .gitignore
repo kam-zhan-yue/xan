@@ -29,3 +29,19 @@ yarn-debug.log*
 yarn-error.log*
 
 .idea/*
+
+# Media
+/media/
+
+# Terraform
+.terraform/
+*.tfstate
+*.tfstate.*
+*.tfvars
+*.tfvars.json
+*.tfplan
+crash.log
+crash.*.log
+
+# Keep provider lock file
+!.terraform.lock.hcl

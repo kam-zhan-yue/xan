@@ -12,7 +12,12 @@ const filterAndSort = (blogs, category: string) => {
 
 const blogs = Object.values(import.meta.glob('../pages/blog/*/index.md', { eager: true }))
 const programmingBlogs = filterAndSort(blogs, 'programming')
+const techArtBlogs = filterAndSort(blogs, 'tech-art')
 ---
 <BlogList title="Programming">
   {programmingBlogs.map(blog => <BlogListItem to={blog.url} title={blog.frontmatter.title} published={blog.frontmatter.published}/>)} 
+</BlogList>
+
+<BlogList title="Technical Art">
+  {techArtBlogs.map(blog => <BlogListItem to={blog.url} title={blog.frontmatter.title} published={blog.frontmatter.published}/>)} 
 </BlogList>

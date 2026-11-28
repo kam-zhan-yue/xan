@@ -1,0 +1,10 @@
+[env]
+AWS_PROFILE = "portfolio"
+AWS_REGION = "ap-northeast-1"
+AWS_DEFAULT_REGION = "ap-northeast-1"
+
+[tools]
+terraform = "latest"
+
+[tasks.sync]
+run = "./infra/upload-media.sh"
