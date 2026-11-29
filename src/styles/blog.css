@@ -9,6 +9,12 @@
   border-radius: 8px;
 }
 
+.blog video {
+  border: 2px solid black;
+  border-radius: 8px;
+  margin-bottom: 8px;
+}
+
 .blog blockquote {
   border-left: 2px solid var(--color-secondary);
   padding-left: 6px;
