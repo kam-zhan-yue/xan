@@ -1,6 +1,6 @@
 ---
 layout: /src/layouts/BlogLayout.astro
-title: Recreating Breath of the Wild's Stasis Effect
+title: Recreating Breath of the Wild's Stasis Rune
 category: tech-art
 published: 2026-11-29
 ---
