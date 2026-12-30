@@ -77,3 +77,12 @@ The new password registration. Up to 12 characters???!!!
 
 
 ## Health Insurance and Pensions
+
+Just my fucking luck. After a year of being on company health insurance, I get a
+mail from Kyoto saying that I have outstanding fees in my previous national
+health insurance. And of course, the only way to pay this is to MAIL THEM MY
+BANKING DETAILS?!
+
+Not only that, but the last time I went to settle my health insurance when I
+switched over to the company one and settled the National Health Insurance, I
+literally asked them "Do I have any other fees to pay" and they said "No".
